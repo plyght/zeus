@@ -1,0 +1,37 @@
+{
+  "name": "@plyght/zeus",
+  "version": "0.1.0",
+  "description": "Opinionated full-stack TypeScript scaffolding tool",
+  "type": "module",
+  "bin": {
+    "zeus": "./dist/cli.js"
+  },
+  "files": ["dist", "templates"],
+  "scripts": {
+    "build": "bun build src/cli.ts --outdir dist --target node --minify",
+    "dev": "bun run src/cli.ts",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "check": "biome check --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["cli", "template", "nextjs", "hono", "bun", "typescript", "scaffolding"],
+  "author": "plyght",
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/bun": "latest",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

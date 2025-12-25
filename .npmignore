@@ -1,0 +1,8 @@
+src/
+tsconfig.json
+biome.json
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local
